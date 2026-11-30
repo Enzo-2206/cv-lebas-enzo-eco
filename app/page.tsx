@@ -8,11 +8,11 @@ export default function Home() {
         {/* COLONNE GAUCHE */}
         <aside className="bg-[#fdf2ea] p-6 text-stone-800 sm:p-8">
           <img
-            src="/photo.webp"
+            src="./photo.webp"
             alt="Enzo Lebas"
             width={144}
             height={144}
-            className="mx-auto mb-6 h-36 w-36 rounded-full border-4 border-white object-cover shadow-sm"
+            className="mx-auto mb-6 h-36 w-36 rounded-full border-4 border-white object-cover object-top shadow-sm"
           />
 
           <section aria-labelledby="skills-title">
