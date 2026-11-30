@@ -1,3 +1,6 @@
+const basePath =
+  process.env.NODE_ENV === "production" ? "/cv-lebas-enzo-eco" : "";
+
 export default function Home() {
   return (
     <main className="mx-auto my-6 max-w-4xl overflow-hidden rounded-lg border border-[#ebd7c8] bg-white shadow-sm sm:my-10">
